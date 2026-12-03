@@ -1,0 +1,19 @@
+{
+  "name": "Мисия Фокус – 30 дни",
+  "short_name": "Мисия Фокус",
+  "description": "Игрова 30-дневна програма за внимание и самостоятелност.",
+  "lang": "bg",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fc",
+  "theme_color": "#233d72",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

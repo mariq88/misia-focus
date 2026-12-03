@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#233d72"><meta name="description" content="30-дневна игрова програма за внимание и самостоятелност.">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="styles.css">
+<title>Мисия Фокус – 30 дни</title>
+</head>
+<body>
+<div class="app">
+<header class="hero">
+  <div class="top"><strong>🚀 МИСИЯ ФОКУС</strong><span class="age">5+</span></div>
+  <h1>Аз мога сам!</h1><p>30 дни малки победи</p>
+  <div class="score"><strong>⭐ <span id="stars">0</span></strong><span>Моите звездички</span></div>
+</header>
+<nav class="tabs">
+  <button class="tab active" data-tab="today">☀️ Днес</button>
+  <button class="tab" data-tab="map">🗺️ 30 дни</button>
+  <button class="tab" data-tab="parent">👨‍👩‍👦 Родител</button>
+</nav>
+<main>
+<section id="today" class="view active">
+  <div class="panel">
+    <div class="dayline"><span id="dayLabel">ДЕН 1</span><span id="daySkill">Внимание</span></div>
+    <h2 id="dayTitle">Мисията на деня</h2><p id="dayIntro"></p>
+    <div class="progress"><div id="dayProgress"></div></div>
+    <p class="tiny" id="stepCount">0 от 3 стъпки</p>
+  </div>
+  <div id="taskList" class="tasks"></div>
+  <div class="panel encouragement"><strong>🧭 Правилото на героя</strong><p>Погледни → Помисли → Опитай → Провери. Ако ти е трудно, можеш да поискаш една подсказка.</p></div>
+</section>
+<section id="map" class="view">
+  <h2>Карта на приключението</h2><p class="muted">Отключвай следващия ден, като завършиш днешната мисия. Няма наказание, ако ти трябва повече време.</p>
+  <div id="dayMap" class="daymap"></div>
+</section>
+<section id="parent" class="view">
+  <div class="panel"><h2>Родителски отчет</h2><p class="muted">Наблюдаваме уменията, без да сравняваме детето с други деца.</p>
+    <div class="stats">
+      <div><b id="completedDays">0</b><span>завършени дни</span></div>
+      <div><b id="totalStars">0</b><span>звездички</span></div>
+      <div><b id="hints">0</b><span>подсказки</span></div>
+      <div><b id="independent">0</b><span>самостоятелни стъпки</span></div>
+    </div>
+  </div>
+  <div class="panel">
+    <h3>Днешни наблюдения</h3>
+    <label><input type="checkbox" data-observe="started"> Започна след инструкцията</label>
+    <label><input type="checkbox" data-observe="continued"> Продължи след затруднение</label>
+    <label><input type="checkbox" data-observe="finished"> Довърши задачата</label>
+    <label><input type="checkbox" data-observe="independent"> Направи стъпка без напомняне</label>
+    <p class="tiny muted">Отметките са за възрастния и се пазят на това устройство.</p>
+  </div>
+  <div class="panel">
+    <h3>Съвет за родителя</h3><p id="parentTip"></p>
+    <button class="secondary" id="reset">Нулирай програмата</button>
+  </div>
+</section>
+</main>
+<footer>Кратки игри · Положително насърчаване · Без състезание</footer>
+</div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-card"><button id="closeModal" class="close" aria-label="Затвори">×</button><div id="modalContent"></div></div>
+</div>
+<div id="toast" class="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
